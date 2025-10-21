@@ -1,0 +1,11 @@
+crewai
+langchain
+langchain-community
+langchain-ollama
+streamlit
+pypdf
+chromadb
+huggingface_hub
+ollama
+sentence-transformers
+requests
